@@ -372,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3895-count-digit-appearances) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Two Pointers
 |  |
 | ------- |
@@ -853,6 +854,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3903-smallest-stable-index-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3904-smallest-stable-index-ii) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Matrix
 |  |
 | ------- |
