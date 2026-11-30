@@ -4,6 +4,7 @@ public:
     vector<vector<int>> mat;
     int m1 = 0;
     int n1 = 0;
+    mt19937 rng;
     Solution(int m, int n) {
         mat.resize(m);
         for(int i = 0; i < m; i++){
@@ -14,15 +15,13 @@ public:
     }
     
     vector<int> flip() {
-        random_device rd;
-        mt19937 gen(rd());
         uniform_int_distribution<int> dist1(0, m1 - 1);
         uniform_int_distribution<int> dist2(0, n1 - 1);
-        int a = dist1(gen);
-        int b = dist2(gen);
+        int a = dist1(rng);
+        int b = dist2(rng);
         while(mat[a][b]){
-            a = dist1(gen);
-            b = dist2(gen);
+            a = dist1(rng);
+            b = dist2(rng);
         }
         
         mat[a][b] = 1;
