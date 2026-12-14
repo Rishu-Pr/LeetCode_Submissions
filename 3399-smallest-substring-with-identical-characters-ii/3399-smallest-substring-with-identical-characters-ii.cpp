@@ -15,14 +15,12 @@ public:
         }
         lengths.push_back(cnt);
 
-        string compr = "1010";
-        while(compr.size() < 1e5){
-            compr += compr;
-        }
-
         int pttrn1 = 0;
         for(int i = 0; i < size; i++){
-            if(s[i] != compr[i]){
+            if(i % 2 && s[i] != '1'){
+                pttrn1++;
+            }
+            else if(!(i % 2) && s[i] != '0'){
                 pttrn1++;
             }
         }
