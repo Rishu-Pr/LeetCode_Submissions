@@ -14,13 +14,26 @@ class Solution {
 public:
     vector<vector<int>> findSolution(CustomFunction& customfunction, int z) {
         vector<vector<int>> ans;
-        for(int x = 1; x <= 1000; x++){
-            for(int y = 1; y <= 1000; y++){
-                if(customfunction.f(x,y) == z){
-                    ans.push_back({x,y});
-                }
+        int x = 1;
+        int y = 1000;
+
+        while(x <= 1000 && y >= 1){
+            int v = customfunction.f(x, y);
+            if(v == z){
+                ans.push_back({x,y});
+                x++;
+                y--;
+            }
+            else if(v < z){
+                x++;
+            }
+            else{
+                y--;
             }
         }
+
+        return ans;
+        
         return ans;
     }
 };
