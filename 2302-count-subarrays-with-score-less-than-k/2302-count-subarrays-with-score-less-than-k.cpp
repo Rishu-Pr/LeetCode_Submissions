@@ -3,7 +3,7 @@ public:
     long long countSubarrays(vector<int>& nums, long long k) {
         long long cnt = 0;
         long long prd = 0;
-        long long n = nums.size();
+        int n = nums.size();
         int s = 0;
         
         int t = 0;
@@ -18,6 +18,6 @@ public:
             }
         }
 
-        return (n * (n + 1) / 2) - cnt;
+        return (1ll * n * (n + 1) / 2) - cnt;
     }
 };
