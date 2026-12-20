@@ -9,12 +9,9 @@ public:
         }
         k %= sum;
         for(int i = 0; i < s; i++){
-            int x = chalk[i];
-            if(k < x){
+            k -= chalk[i];
+            if (k < 0) {
                 return i;
-            }
-            else{
-                k -= x;
             }
         }
 
