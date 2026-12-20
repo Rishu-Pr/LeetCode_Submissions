@@ -2,18 +2,19 @@ class Solution {
 public:
     int chalkReplacer(vector<int>& chalk, int k) {
         int s = chalk.size();
-        vector<long long> c(s);
+        long long sum = 0;
+ 
         for(int i = 0; i < s; i++){
-            c[i] = chalk[i];
+            sum += chalk[i];
         }
-        for(int i = 1; i < s; i++){
-            c[i] += c[i - 1];
-        }
-        k %= c.back();
+        k %= sum;
         for(int i = 0; i < s; i++){
-            int x = c[i];
+            int x = chalk[i];
             if(k < x){
                 return i;
+            }
+            else{
+                k -= x;
             }
         }
 
