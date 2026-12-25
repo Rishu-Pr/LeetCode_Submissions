@@ -373,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1622-fancy-sequence](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1622-fancy-sequence) |
+| [1641-count-sorted-vowel-strings](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1641-count-sorted-vowel-strings) |
 | [1690-stone-game-vii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1690-stone-game-vii) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1759-count-number-of-homogenous-substrings) |
 | [1799-maximize-score-after-n-operations](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1799-maximize-score-after-n-operations) |
@@ -1119,6 +1120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1626-best-team-with-no-conflicts](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1626-best-team-with-no-conflicts) |
 | [1638-count-substrings-that-differ-by-one-character](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1638-count-substrings-that-differ-by-one-character) |
 | [1639-number-of-ways-to-form-a-target-string-given-a-dictionary](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1639-number-of-ways-to-form-a-target-string-given-a-dictionary) |
+| [1641-count-sorted-vowel-strings](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1641-count-sorted-vowel-strings) |
 | [1690-stone-game-vii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1690-stone-game-vii) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1745-palindrome-partitioning-iv](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1745-palindrome-partitioning-iv) |
@@ -1439,6 +1441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
+| [1641-count-sorted-vowel-strings](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1641-count-sorted-vowel-strings) |
 | [2063-vowels-of-all-substrings](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/2063-vowels-of-all-substrings) |
 ## Recursion
 |  |
