@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3838-weighted-word-mapping](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3889-mirror-frequency-distance](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3889-mirror-frequency-distance) |
+| [3894-traffic-signal-color](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3895-count-digit-appearances) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/4061-minimum-queen-moves-to-reach-target) |
@@ -1301,6 +1303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3838-weighted-word-mapping](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
