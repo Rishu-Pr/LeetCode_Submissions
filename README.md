@@ -1030,6 +1030,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/4061-minimum-queen-moves-to-reach-target) |
@@ -1490,6 +1491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3903-smallest-stable-index-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Combinatorics
 |  |
 | ------- |
