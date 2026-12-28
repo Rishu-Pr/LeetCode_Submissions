@@ -521,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0886-possible-bipartition) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1267-count-servers-that-communicate](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1306-jump-game-iii) |
@@ -544,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0886-possible-bipartition) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1267-count-servers-that-communicate](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1306-jump-game-iii) |
@@ -1674,6 +1676,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0886-possible-bipartition) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/2976-minimum-cost-to-convert-string-i) |
@@ -1847,6 +1850,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0785-is-graph-bipartite](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0886-possible-bipartition) |
 | [1267-count-servers-that-communicate](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1267-count-servers-that-communicate) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -1933,8 +1937,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0886-possible-bipartition) |
 ## Bipartite Graph
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0886-possible-bipartition) |
 <!---LeetCode Topics End-->
