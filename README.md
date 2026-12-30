@@ -357,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0667-beautiful-arrangement-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0667-beautiful-arrangement-ii) |
 | [0670-maximum-swap](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0670-maximum-swap) |
 | [0672-bulb-switcher-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0672-bulb-switcher-ii) |
+| [0679-24-game](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0679-24-game) |
 | [0738-monotone-increasing-digits](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0738-monotone-increasing-digits) |
 | [0788-rotated-digits](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0788-rotated-digits) |
 | [0805-split-array-with-same-average](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0805-split-array-with-same-average) |
@@ -849,6 +850,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0648-replace-words](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0648-replace-words) |
 | [0658-find-k-closest-elements](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0658-find-k-closest-elements) |
 | [0667-beautiful-arrangement-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0667-beautiful-arrangement-ii) |
+| [0679-24-game](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0679-24-game) |
 | [0690-employee-importance](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0690-employee-importance) |
 | [0692-top-k-frequent-words](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0692-top-k-frequent-words) |
 | [0713-subarray-product-less-than-k](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0713-subarray-product-less-than-k) |
@@ -1555,6 +1557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0357-count-numbers-with-unique-digits](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0491-non-decreasing-subsequences](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0491-non-decreasing-subsequences) |
 | [0494-target-sum](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0494-target-sum) |
+| [0679-24-game](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0679-24-game) |
 | [0797-all-paths-from-source-to-target](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0797-all-paths-from-source-to-target) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0988-smallest-string-starting-from-leaf) |
