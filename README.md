@@ -361,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0679-24-game) |
 | [0738-monotone-increasing-digits](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0738-monotone-increasing-digits) |
+| [0775-global-and-local-inversions](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0775-global-and-local-inversions) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0779-k-th-symbol-in-grammar) |
 | [0788-rotated-digits](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0788-rotated-digits) |
 | [0805-split-array-with-same-average](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0805-split-array-with-same-average) |
@@ -864,6 +865,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0729-my-calendar-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0729-my-calendar-i) |
 | [0745-prefix-and-suffix-search](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0745-prefix-and-suffix-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0746-min-cost-climbing-stairs) |
+| [0775-global-and-local-inversions](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0775-global-and-local-inversions) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0805-split-array-with-same-average](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0805-split-array-with-same-average) |
