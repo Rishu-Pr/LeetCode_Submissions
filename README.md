@@ -1712,6 +1712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1584-min-cost-to-connect-all-points) |
+| [1791-find-center-of-star-graph](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/2976-minimum-cost-to-convert-string-i) |
 ## Topological Sort
