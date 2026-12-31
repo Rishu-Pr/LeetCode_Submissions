@@ -368,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0810-chalkboard-xor-game](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0810-chalkboard-xor-game) |
 | [0829-consecutive-numbers-sum](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0829-consecutive-numbers-sum) |
 | [0836-rectangle-overlap](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0836-rectangle-overlap) |
+| [0858-mirror-reflection](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0858-mirror-reflection) |
 | [0869-reordered-power-of-2](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0869-reordered-power-of-2) |
 | [0877-stone-game](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0877-stone-game) |
 | [0878-nth-magical-number](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0878-nth-magical-number) |
@@ -1243,6 +1244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0335-self-crossing](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0335-self-crossing) |
 | [0593-valid-square](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0593-valid-square) |
 | [0836-rectangle-overlap](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0836-rectangle-overlap) |
+| [0858-mirror-reflection](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0858-mirror-reflection) |
 | [1037-valid-boomerang](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1037-valid-boomerang) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
@@ -1323,6 +1325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0258-add-digits) |
+| [0858-mirror-reflection](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0858-mirror-reflection) |
 | [1201-ugly-number-iii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
 | [1492-the-kth-factor-of-n](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1492-the-kth-factor-of-n) |
 | [1622-fancy-sequence](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1622-fancy-sequence) |
@@ -1874,6 +1877,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0592-fraction-addition-and-subtraction](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0592-fraction-addition-and-subtraction) |
+| [0858-mirror-reflection](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0858-mirror-reflection) |
 | [1201-ugly-number-iii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Linear Algebra
@@ -1947,6 +1951,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Least Common Multiple
 |  |
 | ------- |
+| [0858-mirror-reflection](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0858-mirror-reflection) |
 | [0878-nth-magical-number](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0878-nth-magical-number) |
 | [1201-ugly-number-iii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
 | [3334-find-the-maximum-factor-score-of-array](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3334-find-the-maximum-factor-score-of-array) |
