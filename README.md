@@ -436,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3871-count-commas-in-range-ii) |
@@ -1237,6 +1238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3693-climbing-stairs-ii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Geometry
 |  |
 | ------- |
