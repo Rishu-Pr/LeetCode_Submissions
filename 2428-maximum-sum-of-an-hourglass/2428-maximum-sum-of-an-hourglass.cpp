@@ -4,29 +4,11 @@ public:
         int ans = 0;
         int m = grid.size();
         int n = grid[0].size();
-        vector<vector<int>> temp(m, vector<int>(n, 0));
-        for(int i = 0; i < m; i++){
-            int sum = 0;
-            for(int j = 0; j < n; j++){
-                sum += grid[i][j];
-                temp[i][j] = sum;
+        for(int i=0; i < m - 2; i++){
+            for(int j=0; j < n - 2; j++){
+                int sum = grid[i][j] + grid[i][j + 1] + grid[i][j + 2] + grid[i + 1][j + 1] + grid[i + 2][j] + grid[i + 2][j + 1] + grid[i + 2][j + 2];
+                ans = max(ans, sum);
             }
-        }
-
-        int t = 0;
-        int b = 2;
-        while(b < m){
-            int l = -1;
-            int r = 2;
-            int x = 1;
-            while(r < n){
-                int res1 = (l < 0) ? 0 : temp[t][l];
-                int res2 = (l < 0) ? 0 : temp[b][l];
-                int res = temp[t][r] + temp[b][r] - res1 - res2 + grid[t + 1][x];
-                ans = max(ans, res);
-                l++; r++; x++;
-            }
-            t++; b++;
         }
 
         return ans;
