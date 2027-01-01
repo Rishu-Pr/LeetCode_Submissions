@@ -8,9 +8,8 @@ public:
         int yp = -1;
         int x = 0;
         int y = 0;
-        set<pair<int, int>> map;
 
-        while(!map.count({x, y}) && x >= 0 && y >= 0 && x < n && y < m){
+        while(x >= 0 && y >= 0 && x < n && y < m && grid[x][y] != 'V'){
             char c = grid[x][y];
             xp = x;
             yp = y;
@@ -26,7 +25,7 @@ public:
             else{
                 x++;
             }
-            map.insert({xp, yp});
+            grid[xp][yp] = 'V';
         }
         return {xp, yp};
     }
