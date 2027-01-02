@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0811-subdomain-visit-count](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0811-subdomain-visit-count) |
 | [0856-score-of-parentheses](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0856-score-of-parentheses) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0884-uncommon-words-from-two-sentences) |
+| [0899-orderly-queue](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0899-orderly-queue) |
 | [0906-super-palindromes](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0906-super-palindromes) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0940-distinct-subsequences-ii) |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0869-reordered-power-of-2](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0869-reordered-power-of-2) |
 | [0877-stone-game](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0877-stone-game) |
 | [0878-nth-magical-number](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0878-nth-magical-number) |
+| [0899-orderly-queue](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0899-orderly-queue) |
 | [0906-super-palindromes](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0906-super-palindromes) |
 | [0910-smallest-range-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0910-smallest-range-ii) |
 | [0970-powerful-integers](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0970-powerful-integers) |
@@ -1289,6 +1291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0791-custom-sort-string](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0791-custom-sort-string) |
 | [0846-hand-of-straights](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0846-hand-of-straights) |
 | [0869-reordered-power-of-2](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0869-reordered-power-of-2) |
+| [0899-orderly-queue](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0899-orderly-queue) |
 | [0910-smallest-range-ii](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0910-smallest-range-ii) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1090-largest-values-from-labels](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/1090-largest-values-from-labels) |
@@ -2032,4 +2035,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0202-happy-number) |
+## Lexicographically Minimal String Rotation
+|  |
+| ------- |
+| [0899-orderly-queue](https://github.com/Rishu-Pr/LeetCode_Submissions/tree/master/0899-orderly-queue) |
 <!---LeetCode Topics End-->
